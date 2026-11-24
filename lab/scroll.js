@@ -38,7 +38,7 @@ export function scrollVelocityDemo() {
   meter.className = 'sv__meter';
   meter.textContent = 'VELOCITY 0.000';
 
-  const rows = ['FocusOS', 'PromptProbe', 'VulnScan', 'SlideAir', 'RepoRoast', 'EquityLens', 'KeyHound'].map(
+  const rows = ['FocusOS', 'PromptProbe', 'VulnScan', 'SlideAir', 'EquityLens', 'KeyHound'].map(
     (t) => {
       const d = document.createElement('div');
       d.className = 'sv__row';

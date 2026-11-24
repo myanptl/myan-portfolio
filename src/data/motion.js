@@ -1,7 +1,6 @@
 // Motion work, all made in code. Videos: music first, cut on its notes,
 // frames rendered in a headless browser. Sites: scroll-driven, no model files.
 export const motionReel = [
-  { slug: 'reel', name: 'Showreel' },
   { slug: 'iphone-duo', name: 'iPhone Duo ad' },
   { slug: 'rtx-5090', name: 'RTX 5090 ad' },
 ];

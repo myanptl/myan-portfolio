@@ -43,7 +43,7 @@ technical-numeral vocabulary retained below.
 ## The organising idea
 
 Myan has given every product its own committed palette: FocusOS, VulnScan's
-manila dossier, SlideStack's cream and orange, RepoRoast's oxblood, NYE's deep
+manila dossier, NYE's deep
 green. On a black and white site, **his screenshots become the only color on the
 page.**
 
@@ -107,11 +107,8 @@ All 7 web products returned HTTP 200 on 2026-08-14 and can be captured live.
 | PromptProbe | promptprobe.vercel.app |
 | SlideAir | slideair.vercel.app |
 | VulnScan | vulnscan-xi.vercel.app |
-| SlideStack | slidestack-beta.vercel.app |
-| RepoRoast | reporoast-alpha.vercel.app |
 | NYE Media | nyemedia.org, plus existing event photography in `nye-media/public/` |
 | keyhound | terminal capture, CLI running a scan |
-| fable-jarvis | terminal capture, daily briefing |
 | etf-research-mcp | terminal capture, tool call output |
 | EquityLens | the scoring table, captured from the local build |
 

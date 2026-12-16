@@ -11,7 +11,6 @@ export const workIndex = [
   { name: 'SlideAir', role: 'Present with hand gestures', at: 'web', href: 'https://slideair.vercel.app' },
   { name: 'VulnScan', role: 'Finds OWASP Top 10 bugs', at: 'web', href: 'https://vulnscan-xi.vercel.app/' },
   { name: 'PromptProbe', role: 'Red-teams your LLM app', at: 'web', href: 'https://promptprobe.vercel.app' },
-  { name: 'keyhound', role: 'Catches leaked API keys', at: 'web', href: 'https://keyhound-sigma.vercel.app' },
   { name: 'golive-mcp', role: 'Checks a site before launch', at: 'npm', href: 'https://www.npmjs.com/package/golive-mcp' },
   { name: 'housestyle-mcp', role: 'Spots AI-made CSS', at: 'npm', href: 'https://www.npmjs.com/package/housestyle-mcp' },
 ];

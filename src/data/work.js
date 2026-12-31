@@ -13,4 +13,5 @@ export const workIndex = [
   { name: 'PromptProbe', role: 'Red-teams your LLM app', at: 'web', href: 'https://promptprobe.vercel.app' },
   { name: 'golive-mcp', role: 'Checks a site before launch', at: 'npm', href: 'https://www.npmjs.com/package/golive-mcp' },
   { name: 'housestyle-mcp', role: 'Spots AI-made CSS', at: 'npm', href: 'https://www.npmjs.com/package/housestyle-mcp' },
+  { name: 'Turbofan', role: 'A jet engine that comes apart', at: 'web', href: 'https://turbofan-sigma.vercel.app' },
 ];

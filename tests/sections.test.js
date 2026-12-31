@@ -5,7 +5,8 @@ describe('sectionFromHash', () => {
   it('maps a page hash to its section', () => {
     expect(sectionFromHash('#/projects').title).toBe('Projects');
     expect(sectionFromHash('#experience').title).toBe('Experience');
-    expect(sectionFromHash('#/MOTION').title).toBe('Motion');
+    expect(sectionFromHash('#/PROGRAMS').title).toBe('Programs');
+    expect(sectionFromHash('#/motion')).toBeNull();
   });
 
   it('returns null for home and unknown hashes', () => {
